@@ -1,0 +1,14 @@
+{
+  "name": "Между — отсчёт времени",
+  "short_name": "Между",
+  "description": "Отсчёт времени между двумя важными датами.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0f17",
+  "theme_color": "#11131b",
+  "icons": [
+    {"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
